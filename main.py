@@ -1,6 +1,6 @@
 import os
 
-# Oversalted Soup Rescue, first draft after team review.
+# Oversalted Soup Rescue, revised after team review.
 ENTRY = """1. Ladle out one third of the broth into a jug; keep the vegetables.
 2. Top the pot back up with unsalted water or stock, simmer 5 minutes.
 3. Stir in 400 g canned unsalted tomatoes or 2 grated carrots; simmer 5 more minutes.
